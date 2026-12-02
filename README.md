@@ -1,0 +1,167 @@
+# Modeling and Analysis of Time Series Data
+
+University of Michigan STATS 531/631 Winter 2026. Instructor: Edward L. Ionides
+
+## Course description
+
+This course gives an introduction to time series analysis using time domain methods and frequency domain methods. 
+The goal is to acquire the theoretical and computational skills required to investigate data collected as a time series. 
+The first half of the course will develop classical time series methodology, including auto-regressive moving average (ARMA) models, regression with ARMA errors, and estimation of the spectral density.
+The second half of the course will focus on state space model techniques for fitting structured dynamic models to time series data. 
+We will progress from fitting linear, Gaussian dynamic models to fitting nonlinear models for which Monte Carlo methods are required.
+Examples will be drawn from ecology, economics, epidemiology, finance and elsewhere.
+
+Additional information is in the [syllabus](syllabus.html).
+A provisional schedule for the topics is [posted](cal/cal.pdf) but deviations from this schedule may occur.
+Please follow the [issues](https://github.com/ionides/531w26/issues) for the course GitHub repository at [https://github.com/ionides/531w26](https://github.com/ionides/531w26).
+You are more than welcome to contribute issues and/or pull requests to the course repo.
+The repository is public, so your contributions should be polite and respectful.
+
+631 includes a [reading group](631/) where we discuss a research paper each week.
+Students registering for 631 are expected to have taken at least one core PhD-level class such as STATS 600.
+
+--------------
+
+## Class notes
+
+1. [Introduction](01)
+
+2. [Estimating trend and autocovariance](02)
+
+3. [Stationarity, white noise, and some basic time series models](03)
+
+4. [Linear time series models and the algebra of ARMA models](04)
+
+5. [Parameter estimation and model identification for ARMA models](05)
+
+6. [Extending the ARMA model: Seasonality, integration and trend](06)
+
+7. [Introduction to time series analysis in the frequency domain](07)
+
+8. [Smoothing in the time and frequency domains](08)
+
+9. [Case study: An association between unemployment and mortality?](09)
+
+10. [Forecasting](10)
+
+11. [Introduction to partially observed Markov process models](11)
+
+12. [Introduction to simulation-based inference for epidemiological dynamics via the pypomp package](12). 
+    - [Getting started with pypomp](https://pypomp.github.io/tutorials/sbied/chapter0)
+
+13. [Simulation of stochastic dynamic models](13)
+
+14. [Likelihood for POMP models: Theory and practice](14)
+
+15. [Likelihood maximization for POMP models](15)
+
+16. [A case study of measles: Dynamics revealed in long time series](16)
+
+17. [A case study of financial volatility and a POMP model with observations driving latent dynamics](17). 
+
+18. [A case study of ebola: Model criticism and forecasting](18)
+
+
+Other examples of POMP data analysis, covering diverse topics, are provided by the final projects for previous 531 courses:
+[2025](http://ionides.github.io/531w25/final_project/),
+[2024](http://ionides.github.io/531w24/final_project/),
+[2022](http://ionides.github.io/531w22/final_project/),
+[2021](http://ionides.github.io/531w21/final_project/),
+[2020](http://ionides.github.io/531w20/final_project/),
+[2018](http://ionides.github.io/531w18/final_project/),
+[2016](http://ionides.github.io/531w16/final_project/).
+
+
+## Homework and participation assignments
+
+
+* [Homework 0](hw00). Some course preparation.
+
+* [Homework 1](hw01/q.pdf), due Sun Jan 18, 11:59pm.
+[Solution](hw01/sol01.html).
+
+
+* [Homework 2](hw02/q.pdf), due Tue Jan 27, 11:59pm.
+[Solution](hw02/sol02.html).
+
+
+* [Homework 3](hw03/q.pdf), due Sun Feb 8, 11:59pm.
+[Solution](hw03/sol03.html).
+
+
+* [Homework 4](hw04/q.pdf), due Sun Feb 15, 11:59pm.
+[Solution](hw04/sol04.html).
+
+* [Homework 5](hw05/q.pdf), due Sun Mar 15, 11:59pm.
+[Solution](hw05/sol05.html).
+
+* [Homework 6](hw06/q.pdf), due Sun Mar 22, 11:59pm.
+[Solution](hw06/sol06.html).
+
+* [Homework 7](hw07/q.pdf), due Sun Apr 5
+
+<!--
+[Solution](hw07/sol07.html).
+
+-->
+
+* [Homework 8](hw08/q.pdf), due Sun Apr 12, 11:59pm.
+
+
+## Midterm exams.
+
+These are drawn from the same problem bank as the daily quizzes. They are done without electronic devices and aim to reinforce the foundational course material.
+
+* Exam 1. In class on Monday 2/16.
+[Sample questions](mt1/mt1-all-questions.pdf). [With solutions](mt1/mt1-all-sol.pdf). [Sample midterm](mt1/mt1-sample.pdf) randomly drawn from the test generator; the actual test will use a different seed.
+
+* Exam 2. In class on Wednesday 4/15.
+[Sample questions](mt2/mt2-all-questions.pdf). [With solutions](mt2/mt2-all-sol.pdf). [Sample midterm](mt2/mt2-sample.pdf) randomly drawn from the test generator; the actual test will use a different seed. This is preliminary; more questions may be added before the test.
+
+
+## Midterm project
+
+* [Information](midterm_project/midterm_project_info.html).
+
+* [Midterm peer review report instructions](midterm_project/midterm_review.html)
+
+* [2026 midterm projects](midterm_project/index.html)
+
+
+
+* You are welcome to browse previous midterm projects. The course websites from  [2021](http://ionides.github.io/531w21/midterm_project/), [2022](http://ionides.github.io/531w22/midterm_project/), [2024](http://ionides.github.io/531w24/midterm_project/) and [2025](http://ionides.github.io/531w25/midterm_project/) have a posted summary of peer review comments. Earlier projects are also available, from [2016](http://ionides.github.io/531w16/midterm_project/), [2018](http://ionides.github.io/531w18/midterm_project/) and [2020](http://ionides.github.io/531w20/midterm_project/).
+
+
+## Final project
+
+* [Information](final_project/final_project_info.html)
+
+* [2026 final projects](final_project/index.html)
+
+* [Final peer review report instructions](final_project/final_review.html)
+
+
+* You're welcome to browse previous final projects. The [2025](http://ionides.github.io/531w25/final_project/) [2024](http://ionides.github.io/531w24/final_project/), [2022](http://ionides.github.io/531w22/final_project/) and  [2021](http://ionides.github.io/531w21/final_project/)  final projects have a posted summary of peer review comments. Earlier projects from [2016](http://ionides.github.io/531w16/final_project/), [2018](http://ionides.github.io/531w18/final_project/), [2020](http://ionides.github.io/531w20/final_project/) may also be useful.
+
+
+## Using the Great Lakes cluster
+
+* Great Lakes access will be set up after the midterm project and used for the second half of the course.
+
+* [Introductory notes](greatlakes/index.html) for using our class account on the greatlakes cluster. This is optional but may be helpful for your final project.
+
+* If you are already familiar with using R on Great Lakes, all you need to know is the class account: ```stats531w26s001_class```.
+
+* You are expected to use our class account only for computations related to STATS 531.
+
+* Please share knowledge about cluster computing between group members, and/or on piazza, to help everyone who wants to learn these skills.
+
+* Cluster-related questions can also be emailed to the U-M Information and Technology Services helpdesk, help@umich.edu
+
+
+## Acknowledgements and License
+
+This course and the code involved are made available with a [Creative Commons license](LICENSE).
+A list of acknowledgments is [available](acknowledge.html).
+
+

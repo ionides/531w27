@@ -134,13 +134,14 @@ Wheeler, J., Rosengart, A., Jiang, Z., Tan, K., Treutle, N., & Ionides, E. L. (2
 * 631 students will also complete the same assignments as 531 students. The 631 meeting will count for 20% of the grade, and other components of 531 will be scaled accordingly.
 
 
+<!--
 
 ## Other relevant papers
 
-<!--
+
 6. Week starting Feb 22: [__gu24__](https://arxiv.org/pdf/2312.00752)\
 Mamba is a recently proposed advance on transformers for time series modeling.
--->
+
 
 [__gu24__](https://arxiv.org/pdf/2312.00752).
 Gu, A., & Dao, T. (2024, May). Mamba: Linear-time sequence modeling with selective state spaces. In [_First Conference on Language Modeling_](https://openreview.net/pdf?id=tEYskw1VY2). 
@@ -148,4 +149,8 @@ Gu, A., & Dao, T. (2024, May). Mamba: Linear-time sequence modeling with selecti
 [__subramanian21__](https://doi.org/10.1073/pnas.2019716118).
 Subramanian, R., He, Q., & Pascual, M. (2021). Quantifying asymptomatic infection and transmission of COVID-19 in New York City using observed cases, serology, and testing capacity. _Proceedings of the National Academy of Sciences_, 118(9), e2019716118.
 
+[__lau26__](https://doi.org/10.1073/pnas.2526192123).
+Lau, M. S., Metcalf, C. J. E., Liu, Z., Grenfell, B. T., & Jin, W. (2026). Toward AI foundation models for epidemics: Promise, challenges, and paths forward. Proceedings of the National Academy of Sciences, 123(13), e2526192123.
 
+
+-->
